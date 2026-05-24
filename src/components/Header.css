@@ -1,0 +1,73 @@
+header {
+  background: #222;
+  padding: 20px 40px;
+  overflow: hidden;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  gap: 30px;
+
+  animation: slideLeft 1s ease-out;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #00bfff;
+}
+
+@keyframes slideLeft {
+  from {
+    transform: translateX(300px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.logo {
+  width: 80px;
+  height: auto;
+  padding-right: 22px;
+  
+}
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+  header {
+    padding: 15px;
+  }
+  
+  .logo {
+    width: 55px;
+  }
+
+  .nav {
+    justify-content: center;
+  }
+
+  .menu {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .menu a {
+    font-size: 14px;
+  }
+
+}
