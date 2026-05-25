@@ -20,6 +20,7 @@ function Contactanos(){
                 <h3>Vicitanos En:</h3>
                 <p><li>El Centro del jardin de Canaditas</li> 
                    <li>Horario de 9:00 am - 9:00 pm de lunes a viernes</li> 
+                   <li>Sabado y Domingo de 4:00 pm - 11:00 pm</li>
                 </p>
             </div>
             <div>

@@ -91,7 +91,7 @@ function Body() {
 
       </section>
 
-      <h1>Carta Menu Snacks</h1>
+      <h1><dir>Menú Snacks</dir></h1>
 
       <section className="hero">
         <img

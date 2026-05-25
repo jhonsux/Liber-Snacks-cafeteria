@@ -5,13 +5,13 @@ import './Bolis.css'
 function Bolis(){
     return (
         <div>
-            <h1>Bolis</h1>
+            <h1><dir>Bolis</dir></h1>
             <img 
             src={bolisImg}
             alt="bolis-img" 
             className='bolis-head'
             />
-            <h2>Sabores Disponibles</h2>
+            <h2><dir>Sabores Disponibles</dir></h2>
             <img src={bolisImg1}
             alt="bolis-menu" 
             className='bolis-menu'/>

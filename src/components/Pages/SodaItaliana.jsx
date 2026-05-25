@@ -9,13 +9,13 @@ function SodaItaliana() {
 
     <div>
 
-      <h1>Soda Italiana</h1>
+      <h1><dir>Soda Italiana</dir></h1>
         <img src={sodaImg2} 
         alt="soda-head" 
         className='soda-head' 
         />
 
-      <h2>Menu De Sabores</h2>
+      <h2><dir>Menú De Sabores</dir></h2>
       <img
          src={sodaImg}
          alt="Soda Italiana"

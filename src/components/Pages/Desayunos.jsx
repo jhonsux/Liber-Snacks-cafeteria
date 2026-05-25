@@ -5,12 +5,12 @@ import desayunoImg2 from '../../assets/images/desayunos.jpeg';
 function Desayunos(){
  return(
    <div>
-      <h1>Desayunos</h1>
+      <h1><dir>Desayunos</dir></h1>
       <img src={desayunoImg} 
       alt="desayuno-img" 
       className="fod-image"
       />
-      <h2>Menu Del Desayuno</h2>
+      <h2><dir>Menú Desayunos</dir></h2>
       <img src={desayunoImg2} 
       alt="desayuno-menu" 
       className="desayuno-image"
